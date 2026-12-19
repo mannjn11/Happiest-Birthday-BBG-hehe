@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Harshita 🎀</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="lock">
+  <h2>For Harshita 🔒</h2>
+  <p>Enter the secret code</p>
+  <div id="dots"><i></i><i></i><i></i><i></i></div>
+  <div id="pad"></div>
+  <p id="hint">Hint: a date she knows very well</p>
+</section>
+
+<section id="gate">
+  <div class="arch"><img src="assets/photos/door.jpg" alt="Harshita"></div>
+  <h1>Harshita</h1>
+  <p>Someone built a little universe for you.</p>
+  <button id="enter">Open it</button>
+</section>
+
+<main hidden>
+  <section id="welcome" class="chap">
+    <h2>Happy birthday, Harshita</h2>
+    <p>05 January 2027. Take your time. Everything here was made for you.</p>
+    <div class="arch sm"><img src="assets/photos/throwback.jpg" alt="An old photo" loading="lazy"></div>
+  </section>
+
+  <section id="count" class="chap">
+    <div class="arch sm"><img src="assets/photos/mom.jpg" alt="Harshita and her mother" loading="lazy"></div>
+    <h2>Almost time</h2>
+    <p id="cd"></p>
+  </section>
+
+  <section class="aslide">
+    <div class="arch"><img src="assets/photos/cutesmile.jpg" alt="Harshita" loading="lazy" style="object-position:50% 25%"></div>
+    <h2>Smile first, everything else later.</h2>
+  </section>
+
+  <section id="gallery" class="chap">
+    <h2>The Harshita gallery</h2>
+    <p>Tap any picture to see it big.</p>
+    <div class="wall" id="wall"></div>
+  </section>
+
+  <section id="memories" class="chap">
+    <h2>The last times</h2>
+    <p>Some days feel like goodbyes. We took photos anyway.</p>
+    <div id="lane"></div>
+  </section>
+
+  <section id="moods" class="chap">
+    <h2>Her many moods</h2>
+    <p>Tap the photo to meet the next one.</p>
+    <button id="mcard" class="pol mood" aria-label="Next mood"><img id="mimg" alt="Harshita"><span id="mcap"></span></button>
+    <p id="mcount" class="fb"></p>
+  </section>
+
+  <section id="quiz" class="chap">
+    <h2>The little challenge</h2>
+    <img id="qimg" class="qp" alt="Harshita">
+    <p id="qtext"></p>
+    <div id="qopts"></div>
+    <p id="qfb" class="fb"></p>
+  </section>
+
+  <section id="pop" class="chap">
+    <h2>Pop the balloons</h2>
+    <p>Each balloon hides a photo of her. Pop all eight.</p>
+    <div id="bal"></div>
+    <p id="word" aria-live="polite"></p>
+    <div id="reveal"></div>
+  </section>
+
+  <section id="gifts" class="chap">
+    <h2>Hidden surprises</h2>
+    <p>Pick a box.</p>
+    <div class="boxes" id="boxes"></div>
+    <p id="gnote" class="fb"></p>
+    <img id="gimg" alt="A memory" src="assets/photos/m9.jpg">
+  </section>
+
+  <section id="jar" class="chap">
+    <div class="arch sm"><img src="assets/photos/m6.jpg" alt="Harshita" loading="lazy" style="object-position:50% 25%"></div>
+    <h2>The wish jar</h2>
+    <p id="wintro">Type a wish and send it up to the stars.</p>
+    <input id="wi" maxlength="60" placeholder="I wish..." aria-label="Your wish">
+    <button id="wb" class="btn">Send it up</button>
+    <div id="sky"></div>
+    <p id="wnote" class="fb" aria-live="polite"></p>
+  </section>
+
+  <section class="aslide alt">
+    <div class="arch"><img src="assets/photos/hands.jpg" alt="Harshita" loading="lazy"></div>
+    <h2>Some people just glow.</h2>
+  </section>
+
+  <section id="letter" class="chap">
+    <div class="arch sm"><img src="assets/photos/laugh.jpg" alt="Harshita" loading="lazy" style="object-position:50% 20%"></div>
+    <h2>A letter for you</h2>
+    <button id="env" class="env" aria-label="Open the letter">💌</button>
+    <div id="paper" class="paper" hidden></div>
+  </section>
+
+  <section id="finale" class="chap">
+    <h2>Make a wish</h2>
+    <p id="cmsg">Tap each candle to blow it out.</p>
+    <div class="cake"><div class="candles" id="candles"></div><div class="tier t1"></div><div class="tier t2"></div></div>
+    <img id="fimg" src="assets/photos/finale.jpg" alt="Harshita" hidden>
+    <h3 id="fin" hidden>Happy birthday, Harshita 🎀</h3>
+  </section>
+</main>
+
+<button id="mus" hidden aria-label="Play or pause music">🎵</button>
+<nav id="nav" hidden><button id="back" class="btn">Back</button><span id="pg"></span><button id="next" class="btn">Next</button></nav>
+<div id="lb" hidden><img alt=""><p id="lbc"></p></div>
+<script src="script.js"></script>
+</body>
+</html>
